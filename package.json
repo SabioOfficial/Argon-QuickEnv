@@ -1,0 +1,19 @@
+{
+  "name": "argon-quickenv",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["cli", "developer", "bootstrap", "project"],
+  "author": "Sabio",
+  "license": "MIT",
+  "type": "commonjs",
+  "description": "A CLI tool to quickly bootstrap dev projects",
+  "dependencies": {
+    "commander": "^14.0.1"
+  },
+  "bin": {
+    "quickenv": "index.js"
+  }
+}
